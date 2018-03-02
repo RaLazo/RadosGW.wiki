@@ -1,5 +1,5 @@
 # Welcome to the RadosGW wiki!
  
-*  Commandlineinterface 
-*  grafische Oberfläche
-*  Webinterface
+*  RGWC - Commanlineinterface 
+* [RGWC - GUI](https://github.com/RaLazo/RadosGW/wiki/RGWC---GUI)
+*  RGWC - Webinterface
