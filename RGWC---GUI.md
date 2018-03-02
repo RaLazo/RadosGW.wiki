@@ -7,6 +7,7 @@ Die **RGWC GUI** ist eine einfach zubedienende Benutzeroberfläche für Desktopa
 
 ***
 1. Funktion & Verwendung
+***
 Die **RGWC GUI** hat fast die gleichen Funktionen wie das Commandline Interface nur ermöglicht sie User die 
 eher das Arbeiten mit grafischen Oberflächen gewohnt sind eine gute alternative zur Commandline.
 Die GUI sieht beim start wie folgt aus:
