@@ -15,7 +15,5 @@ Die GUI sieht beim start wie folgt aus:
 
 Bei der ersten Verwendung müssen die Accountdaten für die Verbindung zum Speichercluster eingeben werden. Um die Accountdaten eingeben zu können muss man das File UserData.txt öffnen und folgendes adaptieren.
 
-![USER_DATA](https://github.com/RaLazo/RadosGW/blob/master/PICs/UserData.PNG)
-
-
+![User Data file](https://github.com/RaLazo/RadosGW/blob/master/PICs/UserData.PNG)
 
