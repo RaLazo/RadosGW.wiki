@@ -1,1 +1,1 @@
-Wiki
+Das RGWC - Commandlineinterface ist im README.md ausreichend erklärt.
